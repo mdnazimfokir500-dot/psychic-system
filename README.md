@@ -1,1 +1,1 @@
-# psychic-system
+# psychic-systempsychic-system।
